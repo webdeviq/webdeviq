@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Ali 👋
 
-<!--
-**webdeviq/webdeviq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Software Engineer passionate about building practical software that solves real-world problems.
 
-Here are some ideas to get you started:
+## Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Java & Spring Boot
+* Software Design Patterns
+* React & TypeScript
+* PostgreSQL
+* Docker
+* REST API Design
+* Enterprise Application Development
+
+## Featured Projects
+
+### FullStackIQ.dev
+
+Personal developer blog built with:
+
+* Spring Boot
+* JWT Authentication
+* PostgreSQL
+* React
+* TypeScript
+* Docker
+* Render
+* Vercel
+
+### Enterprise Finance & Operations Systems
+
+Building and maintaining internal applications for:
+
+* Invoice Processing
+* Shipping Line Reporting
+* SAP Integrations
+* Container Terminal Operations
+* EDI Workflows
+
+## Currently Learning
+
+* Head First Design Patterns
+* Spring Security
+* Spring MVC
+* Clean Architecture
+* System Design
+
+## Philosophy
+
+Build. Deploy. Learn. Repeat.
